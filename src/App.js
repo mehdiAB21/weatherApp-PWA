@@ -17,6 +17,8 @@ const fetchWeather = async () =>{
     return;
   }  
 
+  //
+
   setError(null)
   try{
 
